@@ -530,7 +530,7 @@ Vouchr is part of the **Stellar Drips Wave** open-source initiative. Contributio
 5. Ensure TypeScript compiles: `npx tsc --noEmit`
 6. Open a pull request against `main`
 
-Please read [CONTRIBUTING.md](../CONTRIBUTING.md) in the main repo for code style and PR guidelines.
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) for code style and PR guidelines.
 
 ---
 
